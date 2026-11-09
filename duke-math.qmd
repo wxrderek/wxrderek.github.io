@@ -48,20 +48,6 @@ const miniColloquiaData = {
   'upcoming': [
 
     {
-      date: 'October 30, 2026',
-      title: 'An introduction to random matrix theory',
-      presenter: 'Yashraj Vishwakarma',
-      keywords: ['probability theory', 'random matrix theory']
-    },
-
-    {
-      date: 'November 6, 2026',
-      title: 'Mechanics on Lie Groups',
-      presenter: 'Shan Tong',
-      keywords: ['mathematical physics', 'differential geometry', 'dynamical systems']
-    },
-
-    {
       date: 'November 20, 2026',
       title: 'Dynamics in a spiking neural network model',
       presenter: 'Ethan Fazal',
@@ -90,6 +76,21 @@ const miniColloquiaData = {
       presenter: 'Yashraj Vishwakarma',
       keywords: ['complex analysis', 'number theory']
     },
+
+    {
+      date: 'October 30, 2026',
+      title: 'An introduction to random matrix theory',
+      presenter: 'Yashraj Vishwakarma',
+      keywords: ['probability theory', 'random matrix theory']
+    },
+
+    {
+      date: 'November 6, 2026',
+      title: 'Mechanics on Lie Groups',
+      presenter: 'Shan Tang',
+      keywords: ['mathematical physics', 'differential geometry', 'dynamical systems']
+    },
+
   ],
 
 };
