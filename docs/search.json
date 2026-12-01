@@ -67,28 +67,35 @@
     "href": "misc.html",
     "title": "Miscellaneous",
     "section": "",
-    "text": "2026 Triangle Computational and Applied Mathematics Symposium (TriCAMS) [link here] [Fall 2026, Duke] [poster] [lightning talk]\n2026 Duke-ORNL Workshop on Advanced Microscopy & Data-Driven Materials Science [link here] [Fall 2026, Duke] [poster]\nRhodes IID Adventures in Sampling [link here] [Fall 2026, Duke]\nDuke Math Graduate Summer School in Stochastics, Dynamics, and Machine Learning [link here] [Summer 2026, Duke]\nGene Golub SIAM Summer School on Fault-tolerant Algorithms in Quantum Computing [link here] [Summer 2026, Duke]\nQuEra Neutral Atom and Quantum Error Correction Workshop [Summer 2026, Oak Ridge National Lab]\nRhodes IID Algorithmic Advances in Generative AI Conference [Spring 2026, Duke]"
+    "text": "2026 Triangle Computational and Applied Mathematics Symposium (TriCAMS) [link here] [Fall 2026, Duke] [poster, with award] [lightning talk]\n2026 Duke-ORNL Workshop on Advanced Microscopy & Data-Driven Materials Science [link here] [Fall 2026, Duke] [poster]\nRhodes IID Adventures in Sampling [link here] [Fall 2026, Duke]\nDuke Math Graduate Summer School in Stochastics, Dynamics, and Machine Learning [link here] [Summer 2026, Duke]\nGene Golub SIAM Summer School on Fault-tolerant Algorithms in Quantum Computing [link here] [Summer 2026, Duke]\nQuEra Neutral Atom and Quantum Error Correction Workshop [Summer 2026, Oak Ridge National Lab]\nRhodes IID Algorithmic Advances in Generative AI Conference [Spring 2026, Duke]"
   },
   {
     "objectID": "misc.html#things-i-haveplan-to-participated-in",
     "href": "misc.html#things-i-haveplan-to-participated-in",
     "title": "Miscellaneous",
     "section": "",
-    "text": "2026 Triangle Computational and Applied Mathematics Symposium (TriCAMS) [link here] [Fall 2026, Duke] [poster] [lightning talk]\n2026 Duke-ORNL Workshop on Advanced Microscopy & Data-Driven Materials Science [link here] [Fall 2026, Duke] [poster]\nRhodes IID Adventures in Sampling [link here] [Fall 2026, Duke]\nDuke Math Graduate Summer School in Stochastics, Dynamics, and Machine Learning [link here] [Summer 2026, Duke]\nGene Golub SIAM Summer School on Fault-tolerant Algorithms in Quantum Computing [link here] [Summer 2026, Duke]\nQuEra Neutral Atom and Quantum Error Correction Workshop [Summer 2026, Oak Ridge National Lab]\nRhodes IID Algorithmic Advances in Generative AI Conference [Spring 2026, Duke]"
-  },
-  {
-    "objectID": "misc.html#some-perspectives-on-llms-in-math",
-    "href": "misc.html#some-perspectives-on-llms-in-math",
-    "title": "Miscellaneous",
-    "section": "Some perspectives on LLMs in math",
-    "text": "Some perspectives on LLMs in math\n\n“Happy, those able to know the causes of things”; by Nestor Guillen [blog post here]\n“Mathematics in the age of AI”; by Terence Tao, public lecture at ICM 2026 [slides here]\n“A Severe Misalignment of AI in Mathematics” [declaration here]"
+    "text": "2026 Triangle Computational and Applied Mathematics Symposium (TriCAMS) [link here] [Fall 2026, Duke] [poster, with award] [lightning talk]\n2026 Duke-ORNL Workshop on Advanced Microscopy & Data-Driven Materials Science [link here] [Fall 2026, Duke] [poster]\nRhodes IID Adventures in Sampling [link here] [Fall 2026, Duke]\nDuke Math Graduate Summer School in Stochastics, Dynamics, and Machine Learning [link here] [Summer 2026, Duke]\nGene Golub SIAM Summer School on Fault-tolerant Algorithms in Quantum Computing [link here] [Summer 2026, Duke]\nQuEra Neutral Atom and Quantum Error Correction Workshop [Summer 2026, Oak Ridge National Lab]\nRhodes IID Algorithmic Advances in Generative AI Conference [Spring 2026, Duke]"
   },
   {
     "objectID": "misc.html#resources-i-like",
     "href": "misc.html#resources-i-like",
     "title": "Miscellaneous",
     "section": "Resources I like",
-    "text": "Resources I like\n\nMSRI Summer School on Electronic Structure Theory; by Lin Lin and Jianfeng Lu; 2016 [recordings on MSRI here]\nHandbook of Convergence Theorems for (Stochastic) Gradient Methods; by Guillaume Garrigos and Robert M. Gower; last revised 2024 [arxiv here]\nAn Introduction to Flow Matching and Diffusion Models; by Peter Holderrieth and Ezra Erives; last revised 2026 [arxiv here]\nAn Introduction to Variational Autoencoders; by Durk Kingma and Max Welling; last revised 2019 [arxiv here]"
+    "text": "Resources I like\n\nMSRI Summer School on Electronic Structure Theory; by Lin Lin and Jianfeng Lu; 2016 [recordings on MSRI here]\nHandbook of Convergence Theorems for (Stochastic) Gradient Methods; by Guillaume Garrigos and Robert M. Gower; last revised 2024 [arxiv here]\nA Mathematical Introduction to Diffusion Models; by Jianfeng Lu; last revised 2026 [arxiv here]\nAn Introduction to Flow Matching and Diffusion Models; by Peter Holderrieth and Ezra Erives; last revised 2026 [arxiv here]\nAn Introduction to Variational Autoencoders; by Durk Kingma and Max Welling; last revised 2019 [arxiv here]\nLog-Sobolev Inequalities and Markov Semigroups; course materials by Yuansi Chen, ETH Zurich, Spring 2025 [course page here]\nComputational and Statistical Aspects of Diffusion Models; course materials by Yuansi Chen, ETH Zurich, Spring 2026 [course page here]"
+  },
+  {
+    "objectID": "misc.html#some-perspectives-on-llms-in-math",
+    "href": "misc.html#some-perspectives-on-llms-in-math",
+    "title": "Miscellaneous",
+    "section": "Some perspectives on LLMs in math",
+    "text": "Some perspectives on LLMs in math\n\n“Happy, those able to know the causes of things”; by Nestor Guillen [blog post here]\n“Mathematics in the age of AI”; by Terence Tao, public lecture at ICM 2026 [slides here]\n“A Severe Misalignment of AI in Mathematics” [declaration here]\n“Has AI really changed math forever?”; interview with Ravi Vakil 2026 [Stanford article here]\n“Math is under attack by stupid people”; blog post by Rick Durrett 2026 [blog post here]"
+  },
+  {
+    "objectID": "misc.html#other-interesting-perspectives-on-other-matters",
+    "href": "misc.html#other-interesting-perspectives-on-other-matters",
+    "title": "Miscellaneous",
+    "section": "Other interesting perspectives on other matters",
+    "text": "Other interesting perspectives on other matters\n\n“Why Slop Matters”; Kommers et al, ACM AI Letters 2026 [article here]\nRick’s Ramblings; blog by Rick Durrett [posts here]\n“Career Funneling: How Elite Students Learn to Define and Desire \"Prestigious\" Jobs”; Binder, Davis, Bloom 2015 [UCSD pdf version of article here]"
   },
   {
     "objectID": "misc.html#links-i-visit-often",
