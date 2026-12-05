@@ -44,6 +44,9 @@ website:
       - text: Misc
         href: misc.qmd 
 
+      - text: Thoughts
+        href: thoughts.qmd
+
     right: 
       - icon: github
         href: https://github.com/wxrderek
