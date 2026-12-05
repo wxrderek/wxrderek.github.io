@@ -39,6 +39,19 @@ css:
   + Rick's Ramblings; blog by Rick Durrett [posts [here](https://sites.duke.edu/randomthoughts/)]
   + "Career Funneling: How Elite Students Learn to Define and Desire \"Prestigious\" Jobs"; Binder, Davis, Bloom 2015 [UCSD pdf version of article [here](https://sociology.ucsd.edu/_files/people/binder/binder-davis-bloom-2016.pdf)]
 
+## Things I want to learn more about
+  + Energy-efficient data center networking
+  + The SVG file format
+  + Chinese history 1800-now
+  + Local politics in the U.S.
+  + Ludology
+  + Science fiction short stories
+
+## Things I maybe want to try doing some day
+  + Building a model to run a Fantasy Football team
+  + Writing a Python library to make math-themed graphics
+  + Contributing to the cleaning and preprocessing of public datasets
+
 ## Links I visit often
   + Duke Math events page [link [here](https://math.duke.edu/events)]
   + Math REU programs; maintained by Steve Butler [link [here](https://sites.google.com/view/mathreu)]
@@ -46,3 +59,29 @@ css:
   + [Era Ball](https://eraball.com/)
   + [Krillion](https://krillion.io/)
   + [CATfishing](https://catfishing.net/game/today)
+
+## Books I like
+  + Fahrenheit 451; Ray Bradbury
+  + Genesis; Bernard Beckett
+  + The Stranger; Albert Camus
+  + The Time Machine; H. G. Wells
+  + The Kite Runner; Khaled Hosseini
+
+## Soundtracks I like
+  + Test Drive (How to Train Your Dragon)
+  + Ludwig the Accursed / Holy Blade (Bloodborne)
+  + Living Failures (Bloodborne)
+  + Laurence, the First Vicar (Bloodborne)
+  + Godrick the Grafted (Elden Ring)
+  + One Summer's Day (Spirited Away)
+  + You Say Run (My Hero Academia)
+  + Zoltraak (Frieren)
+  + Dragon Smasher (Frieren)
+  + Wet Hands (Minecraft)
+  + Brainiac Maniac (Plants vs. Zombies)
+  + Legend of the Martial Artist (Hunter x Hunter)
+  + What Shall We Die For (Pirates of the Caribbean)
+  + I don't think now is the best time (Pirates of the Caribbean)
+  + Can You Hear the Music (Oppenheimer)
+  + Ride of the Rohirrim (Lord of the Rings)
+  + Duel of the Fates (Star Wars)
