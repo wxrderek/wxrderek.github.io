@@ -27,8 +27,8 @@ Grad students, postdocs, and faculty are welcomed to attend. (flyer curtesy of [
 ## Math Undergrad Mini-Colloquia
 
 We are running a new series of undergrad talks called the **Math Undergrad Mini-Colloquia**.
-These happen **biweekly**, during the aforementioned Math Teas on **Fridays**, from **1:30-2:30pm** in **Physics 101** (Math Lounge).
-The dates for Fall 2026 are below. All undergrads are welcomed to speak! Sign up to talk [here](https://duke.is/math-undergrad-talks). 
+These happen **biweekly**, during the aforementioned Math Teas on **TBD**, from **TBD-TBD** in **Physics 101** (Math Lounge).
+The dates for Spring 2027 are TBD. All undergrads are welcomed to speak! Sign up to talk [here](https://duke.is/math-undergrad-talks). 
 All (including non-undergrads) are welcome to attend.
 
 ### Upcoming
@@ -48,11 +48,30 @@ const miniColloquiaData = {
   'upcoming': [
 
     {
-      date: 'December 4, 2026',
-      title: 'Applications of rough paths in physics and machine learning',
-      presenter: 'Yashraj Vishwakarma',
-      keywords: ['stochastic analysis', 'machine learning']
+      date: '???',
+      title: '???',
+      presenter: '???',
+      keywords: []
     },
+
+    {
+      date: '???',
+      title: '???',
+      presenter: '???',
+      keywords: []
+    },
+
+    {
+      date: '???',
+      title: '???',
+      presenter: '???',
+      keywords: []
+    },
+
+  ],
+
+  'Spring 2027': [
+
   ],
 
   'Fall 2026': [
@@ -89,6 +108,13 @@ const miniColloquiaData = {
       title: 'Dynamics in a spiking neural network model',
       presenter: 'Ethan Fazal',
       keywords: ['computational neuroscience', 'dynamical systems']
+    },
+
+    {
+      date: 'December 4, 2026',
+      title: 'Applications of rough paths in physics and machine learning',
+      presenter: 'Yashraj Vishwakarma',
+      keywords: ['stochastic analysis', 'machine learning']
     },
 
   ],
