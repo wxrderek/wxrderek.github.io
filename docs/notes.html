@@ -213,21 +213,21 @@ gtag('config', '', { 'anonymize_ip': true});
 </section>
 <section id="math-lecture-notes" class="level2">
 <h2 class="anchored" data-anchor-id="math-lecture-notes">Math Lecture Notes</h2>
-<p>Hand-written notes from some math courses. All are posted with instructor consent; mistakes are my own.</p>
+<p>Hand-written notes from some math courses. All public documents were make public with instructor consent; mistakes are my own.</p>
 <div id="notes-math-lecture-notes" class="notes-section">
 
 </div>
 </section>
 <section id="physics-lecture-notes" class="level2">
 <h2 class="anchored" data-anchor-id="physics-lecture-notes">Physics Lecture Notes</h2>
-<p>Hand-written notes from some physics courses. All are posted with instructor consent; mistakes are my own.</p>
+<p>Hand-written notes from some physics courses. All public documents were made public with instructor consent; mistakes are my own.</p>
 <div id="notes-physics-lecture-notes" class="notes-section">
 
 </div>
 </section>
 <section id="miscellaneous-things" class="level2">
 <h2 class="anchored" data-anchor-id="miscellaneous-things">Miscellaneous Things</h2>
-<p>Some miscellaneous things I’ve written, including course projects, workshop / seminar notes, and other stuff. This is primarily for my own reference.</p>
+<p>Some miscellaneous things I’ve written, including course projects, workshop / seminar / summer school notes, and other stuff. This is primarily for my own reference.</p>
 <div id="notes-misc" class="notes-section">
 
 </div>
@@ -235,6 +235,31 @@ gtag('config', '', { 'anonymize_ip': true});
 const notesData = {
 
   'select-topics': [
+
+    {
+      title: 'Basics of Markov Semigroup Analysis',
+      date: 'Fall 2026',
+      description: 'Basic definitions and statements related to Markov semigroups, and the analysis of Markov processes using semigroup formalism.', 
+      fileSize: '?? MB',
+      filePath: 'files/notes/markov-semigroup-analysis.pdf'
+    },
+
+    {
+      title: 'Short Intro to Rejection Sampling',
+      date: 'Fall 2026',
+      description: 'Short introduction to rejection sampling, including a non-measure-theoretic and a measure-theoretic treatment.', 
+      fileSize: '?? MB',
+      filePath: 'files/notes/intro-to-rejection-sampling.pdf'
+    },
+
+    {
+      title: 'Proofs of Gradient Descent Convergence for Convex, Smooth Functions',
+      date: 'Summer 2026',
+      description: 'Definitions, lemmas, and theorems relevant to the convergence of vanilla gradient descent for convex and Lipschitz smooth functions, with simple, self-contained proofs. Compiled while working through Handbook of Convergence Theorems for (Stochastic) Gradient Methods by Guillaume Garrigos and Robert M. Gower (https://arxiv.org/abs/2301.11235).', 
+      fileSize: '0.2 MB',
+      filePath: 'files/notes/gd-for-convex-and-smooth-functions.pdf'
+    },
+
     {
       title: 'Set Theory for Linear Algebra',
       date: 'Spring 2026',
@@ -242,17 +267,25 @@ const notesData = {
       fileSize: '0.3 MB',
       filePath: 'files/notes/sets-for-linear-algebra.pdf'
     },
-
-    {
-      title: 'Proofs of Gradient Descent Convergence for Convex, Smooth Functions',
-      date: 'Summer 2026',
-      description: 'Definitions, lemmas, and theorems relevant to the convergence of vanilla gradient descent for convex and Lipschitz smooth functions, with simple, self-contained proofs. Compiled while working through Handbook of Convergence Theorems for (Stochastic) Gradient Methods by Guillaume Garrigos and Robert M. Gower (https://arxiv.org/abs/2301.11235)', 
-      fileSize: '0.2 MB',
-      filePath: 'files/notes/gd-for-convex-and-smooth-functions.pdf'
-    },
   ],
 
   'misc': [
+
+    {
+      title: 'Duke Stochastic Dynamics Summer School',
+      date: 'Summer 2026',
+      description: 'Notes taken during the Graduate Summer School in Stochastics, Dynamics, and Machine Learning at Duke.', 
+      fileSize: '6.4 MB',
+      filePath: 'files/notes/stochastic-dynamics-summer-school.pdf'
+    },
+
+    {
+      title: 'Duke Quantum Algorithms Summer School (Week 2)',
+      date: 'Summer 2026',
+      description: 'Notes taken during Week 2 of the Gene Golub SIAM Summer School on Fault-tolerant Algorithms in Quantum Computing at Duke.', 
+      fileSize: '3.7 MB',
+      filePath: 'files/notes/quantum-algorithms-summer-school.pdf'
+    },
 
   ],
 
@@ -303,6 +336,22 @@ const notesData = {
       description: 'Solution strategies for ODE/PDE models of physical systems. Instructor: Tom Witelski. Textbook: Applied Mathematics 4e by J. David Logan.',
       fileSize: '17.3 MB',
       filePath: 'files/notes/Math577Lec.pdf'
+    },
+
+    {
+      title: 'Math 631: Measure Theory',
+      date: 'Fall 2026',
+      description: 'Measure theory and integration, with some functional analysis, Fourier analysis, and probability. Instructor: Alexander Kiselev. Textbook: Measure, Integration and Real Analysis by Sheldon Axler.',
+      fileSize: '?? MB',
+      filePath: 'files/notes/Math631Lec.pdf'
+    },
+
+    {
+      title: 'Math 790: Intro to Fault Tolerant Quantum Computation (minicourse)',
+      date: 'Fall 2026',
+      description: 'Minicourse on basics of quantum error correction and fault tolerant quantum computation. Instructor: Yu Tong. Textbook: NONE.',
+      fileSize: '?? MB',
+      filePath: 'files/notes/Math790Lec-FTQC.pdf'
     },
 
   ],
