@@ -49,6 +49,14 @@ const notesData = {
       fileSize: '0.3 MB',
       filePath: 'files/notes/sets-for-linear-algebra.pdf'
     },
+
+    {
+      title: 'Proofs of Gradient Descent Convergence for Convex, Smooth Functions',
+      date: 'Summer 2026',
+      description: 'Definitions, lemmas, and theorems relevant to the convergence of vanilla gradient descent for convex and Lipschitz smooth functions, with simple, self-contained proofs. Compiled while working through Handbook of Convergence Theorems for (Stochastic) Gradient Methods by Guillaume Garrigos and Robert M. Gower (https://arxiv.org/abs/2301.11235)', 
+      fileSize: '0.2 MB',
+      filePath: 'files/notes/gd-for-convex-and-smooth-functions.pdf'
+    },
   ],
 
   'misc': [

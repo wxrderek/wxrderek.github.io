@@ -40,6 +40,7 @@ css:
   + "Career Funneling: How Elite Students Learn to Define and Desire \"Prestigious\" Jobs"; Binder, Davis, Bloom 2015 [UCSD pdf version of article [here](https://sociology.ucsd.edu/_files/people/binder/binder-davis-bloom-2016.pdf)]
 
 ## Things I want to learn more about
+  + Cultural and social impacts of commercialized AI
   + Energy-efficient data center networking
   + The SVG file format
   + Chinese history 1800-now
